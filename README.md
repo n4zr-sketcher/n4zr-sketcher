@@ -17,10 +17,6 @@
   <img src="https://komarev.com/ghpvc/?username=n4zr-sketcher&label=Profile%20views&color=ff6a3d&style=for-the-badge" alt="Profile views" />
 </p>
 
-<p align="center">
-  <img src="https://media.tenor.com/4CLbOgXPh8cAAAAC/dark-souls.gif" alt="Dark Souls" width="100%" />
-</p>
-
 ---
 
 ## 👨‍💻 About me
